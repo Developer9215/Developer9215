@@ -19,8 +19,8 @@
 
 | 할 수 있는 일 | 어떻게 해 봤는가 | 근거 |
 | :--- | :--- | :--- |
-| 🤖 **LLM을 백엔드에 연결** | 백엔드가 LLM을 호출하는 구조와, LLM 에이전트가 자연어를 해석해 백엔드 API를 골라 호출하는 **Tool Calling** 구조를 모두 구현 | [AI_Native](https://github.com/developer9215/AI_Native) · [Alan-dev](https://github.com/developer9215/Alan-dev) |
-| ⚡ **AI 파이프라인 성능 개선** | 발화마다 하던 TTS 호출(편당 30~40회)을 **화자별 배치 합성**(2회)으로 바꾸고, STT로 편집점을 추출해 발화 단위로 재구성 | 이스트소프트 인턴 |
+| 🤖 **LLM을 백엔드에 연결** | 백엔드가 LLM을 호출하는 구조와, LLM이 자연어 명령을 해석해 **실행할 툴을 고르고, 서버가 허용 목록으로 검증한 뒤 실행**하는 에이전트 구조를 모두 구현 | [AI_Native](https://github.com/developer9215/AI_Native) · [Alan-dev](https://github.com/developer9215/Alan-dev) |
+| ⚡ **AI 파이프라인 성능 개선** | 발화마다 하던 TTS 호출(편당 30~40회)을 **화자별 배치 합성(2회)**으로 바꾸고, STT로 편집점을 추출해 발화 단위로 재구성 | 이스트소프트 인턴 |
 | 🧠 **NLP 모델 학습과 서비스화** | **GPT로 화행을 자동 라벨링**해 학습 데이터를 만들고 **KcELECTRA를 파인튜닝**, Spring Boot API와 크롬 확장으로 서비스 | [AscenTube](https://github.com/developer9215/AscenTube) |
 | 🔄 **실시간 서버 설계와 운영** | Socket.io 서버 권위 상태 관리, 자동 백업 · 복원, 중복 반영 방지. **실제 행사 2회 운영** (12명 → 앵콜 25명) | [다함께 레크리에이션](https://github.com/developer9215/3040-recreation) |
 | 🧭 **팀을 이끌고 끝까지 완성** | 3회 연속 팀장, 코드 리뷰로 일정 조율, 데이터 근거로 합의 도출 | 스마트인재개발원 프로젝트 3회 수상 |
@@ -47,7 +47,7 @@
 
 문서를 넣으면 대본을 만들고 음성 · 이미지를 합성하는 팟캐스트 생성 서비스 개발
 
-- **성능:** 발화마다 하던 TTS 호출(편당 30∼40회)을 **화자별 배치 합성**(2회)으로 바꿔 처리 속도 **4∼5배** 향상
+- **성능:** 발화마다 하던 TTS 호출(편당 30~40회)을 **화자별 배치 합성(2회)**으로 바꿔 처리 속도 **4~5배** 향상
 - **편집점 추출:** 한 번에 합성한 음성을 **STT로 분석해 발화 타임라인을 추출**하고, 발화 단위로 잘라 대화 순서대로 재구성
 - **배포:** Azure 환경의 라이브러리 실행 제약을 분석해 **Queue 기반 비동기 처리** 개선안 도출 · 문서화
 - 🏅 **AI 엔지니어 표창장** (앨런 서비스센터, 2025.12)
@@ -72,7 +72,7 @@
 | **[AI_Native](https://github.com/developer9215/AI_Native)** · [데모](https://ainative-eta.vercel.app) | 백엔드 ↔ LLM 연동 패턴 데모 | 개인 | `Node.js` `Express` `OpenAI API` |
 | **[Alan-dev](https://github.com/developer9215/Alan-dev)** · [데모](https://alen-dev-neon.vercel.app) | 8가지 모드로 유튜브 영상을 요약하는 AI 서비스 | 개인 | `TypeScript` `React` `Express` `OpenAI API` |
 | **[다함께 레크리에이션](https://github.com/developer9215/3040-recreation)** | 청년 모임 행사용 실시간 참여 서비스 | 개인 · 실제 행사 2회 운영 | `Node.js` `Socket.io` `React` `Render` |
-| **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 개인 | `React` `Supabase` `OpenAI API` |
+| **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 팀장/PM · 생성형 AI 해커톤 최고팀웍상 | `React` `Supabase` `OpenAI API` |
 
 ## 🏆 Awards
 

@@ -72,7 +72,7 @@
 | **[AI_Native](https://github.com/developer9215/AI_Native)** · [데모](https://ainative-eta.vercel.app) | 백엔드 ↔ LLM 연동 패턴 데모 | 개인 | `Node.js` `Express` `OpenAI API` |
 | **[Alan-dev](https://github.com/developer9215/Alan-dev)** · [데모](https://alen-dev-neon.vercel.app) | 8가지 모드로 유튜브 영상을 요약하는 AI 서비스 | 개인 | `TypeScript` `React` `Express` `OpenAI API` |
 | **[다함께 레크리에이션](https://github.com/developer9215/3040-recreation)** | 청년 모임 행사용 실시간 참여 서비스 | 개인 · 실제 행사 2회 운영 | `Node.js` `Socket.io` `React` `Render` |
-| **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 팀장/PM · 생성형 AI 해커톤 최고팀웍상 | `React` `Supabase` `OpenAI API` |
+| **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 팀장/PM · 인공지능사관학교 해커톤 | `React` `Supabase` `OpenAI API` |
 
 ## 🏆 Awards
 

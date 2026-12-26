@@ -73,7 +73,7 @@
 | **[Alan-dev](https://github.com/developer9215/Alan-dev)** · [데모](https://alen-dev-neon.vercel.app) | 8가지 모드로 유튜브 영상을 요약하는 AI 서비스 | 개인 | `TypeScript` `React` `Express` `OpenAI API` |
 | **[다함께 레크리에이션](https://github.com/developer9215/3040-recreation)** | 청년 모임 행사용 실시간 참여 서비스 | 개인 · 실제 행사 2회 운영 | `Node.js` `Socket.io` `React` `Render` |
 | **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 팀장/PM · 인공지능사관학교 온라인 해커톤 | `React` `Supabase` `OpenAI API` |
-| **전단지 할인 검증 서비스** *(레포 없음 · 72시간 오프라인 해커톤)* | 전단지 사진을 OCR로 읽고 시세 · 권장소비자가 API와 비교해 과장된 할인율을 가려내는 서비스 | 팀장/PM · 최고팀웍상 | `OCR` `시세 API` |
+| **전단지 할인 검증 서비스** *(레포 없음 · 72시간 오프라인 해커톤)* | 전단지의 할인율이 실제 시세 대비 과장됐는지 판별하는 서비스 (OCR 판독 검증 · 프론트엔드 데모) | 팀장/PM · 프론트엔드 · 발표 · 최고팀웍상 | `Tesseract OCR` |
 
 ## 🏆 Awards
 

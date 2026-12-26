@@ -72,14 +72,14 @@
 | **[AI_Native](https://github.com/developer9215/AI_Native)** · [데모](https://ainative-eta.vercel.app) | 백엔드 ↔ LLM 연동 패턴 데모 | 개인 | `Node.js` `Express` `OpenAI API` |
 | **[Alan-dev](https://github.com/developer9215/Alan-dev)** · [데모](https://alen-dev-neon.vercel.app) | 8가지 모드로 유튜브 영상을 요약하는 AI 서비스 | 개인 | `TypeScript` `React` `Express` `OpenAI API` |
 | **[다함께 레크리에이션](https://github.com/developer9215/3040-recreation)** | 청년 모임 행사용 실시간 참여 서비스 | 개인 · 실제 행사 2회 운영 | `Node.js` `Socket.io` `React` `Render` |
-| **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 팀장/PM · 인공지능사관학교 해커톤 | `React` `Supabase` `OpenAI API` |
+| **[my-resume-universe](https://github.com/developer9215/my-resume-universe)** | 채용공고 분석으로 이력서 · 자소서 · 면접 질문을 만드는 AI 커리어 툴 | 팀장/PM · 인공지능사관학교 온라인 해커톤 | `React` `Supabase` `OpenAI API` |
 
 ## 🏆 Awards
 
 | 수상 | 기관 | 시기 |
 | :--- | :--- | :--- |
 | AI 엔지니어 표창장 | 이스트소프트 앨런 서비스센터 | 2025.12 |
-| 최고팀웍상 (생성형 AI 해커톤) | 인공지능사관학교 | 2025.10 |
+| 최고팀웍상 (생성형 AI 오프라인 해커톤 · 전단지 사진으로 실제 할인율을 검증하는 서비스) | 인공지능사관학교 | 2025.10 |
 | 장려상 · 모범상 (실전융합 프로젝트) | 스마트인재개발원 | 2025.06 |
 | 최우수상 (핵심융합 프로젝트) | 스마트인재개발원 | 2025.04 |
 | 우수상 (미니프로젝트 / 자바페스티벌) | 스마트인재개발원 | 2025.02 |

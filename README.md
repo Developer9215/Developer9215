@@ -68,7 +68,7 @@
 | 프로젝트 | 한 줄 소개 | 역할 · 성과 | 스택 |
 | :--- | :--- | :--- | :--- |
 | **[AscenTube](https://github.com/developer9215/AscenTube)** | 유튜브 댓글 감성 · 화행 분석 대시보드 | 팀장/PM · 실전융합 프로젝트 장려상 | `Spring Boot` `MySQL` `Python` `React` |
-| **맛다움** *(비공개)* | 장문 리뷰를 GPT로 한 줄 요약하는 맛집 리뷰 SNS | 팀장/PM · 핵심융합 프로젝트 최우수상 | `Spring Boot` `MySQL` `React` `GPT API` |
+| **맛다움** *(비공개)* | 장문 리뷰를 GPT로 한 줄 요약하는 맛집 리뷰 SNS | 팀장/PM · 백엔드(Spring Boot) · 핵심융합 프로젝트 최우수상 | `Spring Boot` `MySQL` `React` `GPT API` |
 | **[AI_Native](https://github.com/developer9215/AI_Native)** · [데모](https://ainative-eta.vercel.app) | 백엔드 ↔ LLM 연동 패턴 데모 | 개인 | `Node.js` `Express` `OpenAI API` |
 | **[Alan-dev](https://github.com/developer9215/Alan-dev)** · [데모](https://alen-dev-neon.vercel.app) | 8가지 모드로 유튜브 영상을 요약하는 AI 서비스 | 개인 | `TypeScript` `React` `Express` `OpenAI API` |
 | **[다함께 레크리에이션](https://github.com/developer9215/3040-recreation)** | 청년 모임 행사용 실시간 참여 서비스 | 개인 · 실제 행사 2회 운영 | `Node.js` `Socket.io` `React` `Render` |
